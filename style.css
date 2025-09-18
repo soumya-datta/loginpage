@@ -219,3 +219,55 @@ button.ghost {
   left: 0;
   z-index: 0;
 }
+/* Role Login Section */
+/* Role Buttons (circle style like social buttons) */
+.role-container {
+  margin: 20px 0;
+}
+
+.role-btn {
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 6px;
+  height: 45px;
+  width: 45px;
+  cursor: pointer;
+  color: #333;
+  transition: all 0.3s ease;
+  background: #fff;
+  font-size: 18px;
+}
+
+.role-btn:hover {
+  color: #e50914;
+  box-shadow: 0 0 15px #e50914;
+  transform: scale(1.1);
+}
+
+/* Different role colors (optional glow theme) */
+.role-btn[title="Admin Login"]:hover {
+  color: #b30000;
+  box-shadow: 0 0 15px #b30000;
+}
+.role-btn[title="Donor Login"]:hover {
+  color: #cc0000;
+  box-shadow: 0 0 15px #cc0000;
+}
+.role-btn[title="Hospital Login"]:hover {
+  color: #e50914;
+  box-shadow: 0 0 15px #e50914;
+}
+
+/* Individual Role Colors (optional distinct theme) */
+.role-btn.admin {
+  background: #b30000;
+}
+.role-btn.donor {
+  background: #cc0000;
+}
+.role-btn.hospital {
+  background: #e50914;
+}
